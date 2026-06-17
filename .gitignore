@@ -1,0 +1,11 @@
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# VSCode
+.vscode/
+
+# Environment variables (future-proofing)
+.env
