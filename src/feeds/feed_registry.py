@@ -3,5 +3,9 @@
 FEEDS = [ 
     "https://aeon.co/feed",
     "https://publicdomainreview.org/feed/",
-    "https://news.ycombinator.com/rss"
+    "https://news.ycombinator.com/rss",
+    "https://lithub.com/feed/",
+    "https://thepointmag.com/feed/",
+    "https://www.symmetrymagazine.org/feed",
+    "https://nautil.us/feed/"
 ]
