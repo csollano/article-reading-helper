@@ -17,7 +17,8 @@ Instead of getting overwhelmed by potential decisions of what to read by opening
 ## Initial Sources
 
 * Public Domain Review
-* Noema Magazine
+* Aeon
+* Hacker News
 
 ## Project Status
 
