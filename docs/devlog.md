@@ -85,4 +85,27 @@ Third development session focused on Version 0.3 goals (see roadmap.md).
 
 Future problem to resolve will be cleaning data to avoid non-article results, such as advertising by the site for donation or buying site merchandise. This became apparent during this development session. At this stage I will stick to the roadmap, and will consider this after basic database functionality is complete.
 
+
 ## 17-6-2026 [Version 0.3]
+
+### Worked On:
+
+random_selector.py - Implemented logic for selecting a random article using Python's random module.
+main.py - Added functionality to display the randomly chosen article and removed previous testing print statements.
+
+### Learned:
+
+Previous familiarity with the random module made this fairly straightforward, some refreshing on syntax was done.
+
+### Problems:
+
+N/A. Increment was small enough no issues were encountered.
+
+
+### Next Step:
+Fourth development session focused on Version 0.4 goals (see roadmap.md), importantly includes SQLite. 
+
+## 17-6-2026 [Version 0.4]
+
+
+## 17-6-2026 [Version 1.0]
