@@ -1,0 +1,9 @@
+CREATE_ARTICLES_TABLE = """
+CREATE TABLE IF NOT EXISTS articles (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    title TEXT NOT NULL,
+    link TEXT NOT NULL UNIQUE,
+    source TEXT NOT NULL,
+    date_selected TEXT NOT NULL
+);
+"""
