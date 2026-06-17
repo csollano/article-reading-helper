@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Article Reading Helper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <main class="page">
+        <section class="intro">
+            <p class="eyebrow">Article Reading Helper</p>
+            <h1>Today's reading pick</h1>
+            <p class="lede">One article selected from your curated RSS feeds.</p>
+        </section>
+
+        {% if article %}
+            <section class="article-card">
+                <p class="source">{{ article.source }}</p>
+                <h2>{{ article.title }}</h2>
+                <a class="read-link" href="{{ article.link }}">Read article</a>
+            </section>
+        {% else %}
+            <section class="article-card">
+                <h2>No article found.</h2>
+                <p class="empty-message">Try again after the feeds are available.</p>
+            </section>
+        {% endif %}
+    </main>
+    
+</body>
+
+</html>
