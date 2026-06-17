@@ -7,5 +7,7 @@ __pycache__/
 # VSCode
 .vscode/
 
-# Environment variables (future-proofing)
+# Environment variables
 .env
+
+data/reader.db
