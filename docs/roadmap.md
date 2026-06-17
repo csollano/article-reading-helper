@@ -50,12 +50,17 @@ Select a daily article.
 
 Features:
 
-* [ ] Random article selection
-* [ ] Terminal output
+* [x] Random article selection
+* [x] Terminal output
 
 Success Criteria:
 
 * Program chooses one article from the available pool.
+[x] Outputs in following format to terminal:
+Today's article:
+Title: Stop Killing Games fails to secure EU law despite 1.3M signatures
+Link: https://www.dexerto.com/gaming/stop-killing-games-fails-to-secure-eu-law-despite-1-3m-signatures-3376431/
+Source: Hacker News
 
 ---
 
@@ -66,28 +71,33 @@ Prevent duplicates.
 
 Features:
 
-* [ ] SQLite database
-* [ ] Tracking of articles already sent
+* [x] SQLite database
+* [x] Tracking of articles already sent
 
 Success Criteria:
 
 * Previously selected articles are not chosen again.
-
+[x] Prints to terminal tracking indicator in following format:
+Total articles collected: 180
+Articles not selected before: 179
 ---
 
 # Version 1.0
 
 Goal:
-Daily usable product.
+Usable product.
 
 Features:
 
-* [ ] Email delivery
+* [x] Email delivery
 * [ ] Automated scheduling
 
 Success Criteria:
 
-* User receives one article each day.
+* User receives one article, email can be sent with relevant information.
+[x] Tested through terminal, sent from personal email to itself. Sends source, link and title as well as 'Your Daily Reading' subject.
+
+-Automated scheduling decided to make a later feature as it is not strictly necessary.
 
 ---
 
