@@ -13,13 +13,16 @@ Prove that articles can be collected.
 
 Features:
 
-* [ ] Read a single RSS feed
-* [ ] Display article titles
-* [ ] Basic project structure
+* [x] Read a single RSS feed
+* [x] Display article titles (also displays source and link)
+* [x] Basic project structure
 
 Success Criteria:
 
 * Program successfully retrieves articles from one source.
+[x] Tested with The Public Domain Review
+
+As of 17.6.26, prints to terminal successfully.
 
 ---
 

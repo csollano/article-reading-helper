@@ -114,6 +114,7 @@ Why it exists:
 * Keeps sources separate from logic
 * Makes adding/removing feeds trivial
 
+
 ---
 
 ### rss_reader.py
@@ -140,6 +141,11 @@ Why separate:
 
 * RSS parsing is a self-contained concern
 * Can be replaced later (API, scraping, etc.)
+
+### Uses:
+#### feedparser
+feedparser is a Python library that reads RSS feeds and turns them into usable Python objects.
+As RSS feeds are usually in XML, feedparser is used to convert RSS into Python dictionaries for easier manipulation.
 
 ---
 
