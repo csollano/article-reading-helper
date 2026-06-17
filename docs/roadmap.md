@@ -108,7 +108,7 @@ Introduce web interface.
 
 Features:
 
-* [ ] Flask application
+* [x] Flask application
 * [ ] Today's article page
 
 Success Criteria:
@@ -124,7 +124,7 @@ Introduce web interactivity.
 
 Features:
 
-* [ ] Add UI
+* [x] Add UI
 
 
 Success Criteria:
@@ -133,6 +133,19 @@ Success Criteria:
 
 ---
 
+# Version 2.2 (New)
+Goal:
+Introduce triggering email code Flask route and corresponding UI.
+
+Features:
+
+* []
+
+Success Criteria:
+
+* Clicking UI button triggers email to be sent.
+
+
 # Future Ideas
 
 * AI summaries
@@ -140,3 +153,4 @@ Success Criteria:
 * Reading streaks
 * Mobile app
 * React frontend
+* Calendar scheduling for email
