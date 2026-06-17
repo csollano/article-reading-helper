@@ -4,7 +4,7 @@
 
 The Article Reading Helper selects an article from a curated list of web publications.
 
-The goal is to reduce decision fatigue and encourage regular exploration of thoughtful writing across history, philosophy, technology, politics, culture, science, and related fields.
+The goal is to reduce decision fatigue and encourage regular exploration of writing across history, philosophy, technology, politics, culture, science, and related fields.
 
 ## Core Idea
 
