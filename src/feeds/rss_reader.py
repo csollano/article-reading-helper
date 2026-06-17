@@ -15,7 +15,12 @@ def get_articles():
 
     for feed_url in FEEDS: # Loop through each feed URL in the FEEDS list and parse the feed to extract article information.
 
-        feed = feedparser.parse(feed_url) # Parse the RSS feed using feedparser. This will return a feed object that contains information about the feed and its entries (articles).
+        feed = feedparser.parse(
+            feed_url,
+            request_headers={
+                "User-Agent": "ArticleChoiceHelperStudentProject/0.2 (educational use)" # Sets a custom User-Agent header to identify the application when making requests to the RSS feeds, good practice to avoid being blocked by servers that may restrict access from unknown/default user agents and good etiquette.
+            }
+        ) # Parse the RSS feed using feedparser. This will return a feed object that contains information about the feed and its entries (articles).
 
         if feed.bozo:
             continue 
