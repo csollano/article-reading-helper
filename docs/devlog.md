@@ -107,5 +107,87 @@ Fourth development session focused on Version 0.4 goals (see roadmap.md), import
 
 ## 17-6-2026 [Version 0.4]
 
+### Worked On:
+
+schema.py
+storage.py
+
+### Learned:
+
+instability of rss
+
+### Problems:
+
+related to learning. turned out not to be a huge problem for project goal (could go back and figure out which source caused it, but seemed unnecessary as functionality still intact)
+
+### Next Step:
+
 
 ## 17-6-2026 [Version 1.0]
+
+
+### Worked On:
+
+email_sender.py
+main.py
+
+### Learned:
+
+os, dotenv, refamiliarisation with smtplib, email.message
+
+### Problems:
+
+
+### Next Step:
+
+## 17-6-2026 [Version 2.0]
+
+### Worked On:
+
+all files inside the web subfolder -
+
+### Learned:
+
+working with terminal i.e. why py -m flask --app web.app run works > vscode
+use of __init__.py 
+
+### Problems:
+
+configuring root of project so src could be used as backend
+
+### Solution and Reasoning
+
+### Next Step:
+
+## 17-6-2026 [Version 2.1]
+
+
+### Worked On:
+
+index.html
+style.css
+
+### Learned:
+
+eyebrow. codex assistant for styling again. explain why. cite prompt.
+
+### Problems:
+
+
+### Next Step:
+
+
+
+## 18-6-2026 [Version 2.2]
+
+
+### Worked On:
+
+
+### Learned:
+
+
+### Problems:
+
+
+### Next Step:
