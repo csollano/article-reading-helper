@@ -1,7 +1,7 @@
 # Devlog
 This document combines a changelog and key learnings from the development process of the Article Reading Helper.
 
-## 17-6-2026 [Version 0.0.0]
+## 17-6-2026 [Version 0.0]
 ### Worked On:
 
 Setting up basic folder structure (data, docs, src, tests, gitignore, readme) and deciding upon what documentation would be carried out. 
@@ -56,3 +56,33 @@ Second development session focused on Version 0.2 goals (see roadmap.md).
 Likely problem to resolve will be the size of the list (too large to be convienent for testing). This comes from the observation that one source was fairly large to print in this session (Version 0.1).
 
 
+## 17-6-2026 [Version 0.2]
+### Worked On:
+
+feed_registry.py - Added two more RSS sources into the python list (Aeon, HackerNews)
+rss_reader.py - Added a request header and commenting noting runtime complexity.
+main.py - Implemented functionality for setting a maximum number of articles displayed in terminal to aid testing, and relevant print statements for clarity.
+
+Resolved a bug in trying to integrate Noema (more details under Problems/Solution)
+
+Conducted success criteria testing, updated documentation to reflect 0.2 (Articles can be collected from at least three sources) after confirmation in terminal.
+
+### Learned:
+
+How websites differ on RSS availability (Some publications provide public RSS feeds that can be consumed directly, while others do not expose RSS feeds or restrict access) and what request headers are relevant to this application type.
+
+### Problems:
+
+One intended source (Noema) did not provide an easily accessible RSS feed for this project, preventing article retrieval. This caused a bug during testing where these did not display in terminal.
+
+### Solution and Reasoning:
+
+In feed_registry.py, I replaced Noema with alternative sources (HackerNews, Aeon) which provided publicly accessible RSS feeds and non-paywalled articles (manually checked by accessing the sites), so development could continue without changing the project's architecture. 
+
+### Next Step:
+
+Third development session focused on Version 0.3 goals (see roadmap.md). 
+
+Future problem to resolve will be cleaning data to avoid non-article results, such as advertising by the site for donation or buying site merchandise. This became apparent during this development session. At this stage I will stick to the roadmap, and will consider this after basic database functionality is complete.
+
+## 17-6-2026 [Version 0.3]

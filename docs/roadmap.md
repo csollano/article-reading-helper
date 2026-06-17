@@ -33,12 +33,13 @@ Aggregate multiple sources.
 
 Features:
 
-* [ ] Multiple RSS feeds
-* [ ] Unify to a single article list
+* [x] Multiple RSS feeds
+* [x] Unify to a single article list
 
 Success Criteria:
 
 * Articles can be collected from at least three sources.
+[x] Tested with Aeon, Public Domain Review and Hacker News. Prints to terminal.
 
 ---
 
